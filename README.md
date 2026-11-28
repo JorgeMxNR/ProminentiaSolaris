@@ -78,7 +78,3 @@ Para mostrar una imagen con un ancho limitado, como el ejemplo de este README, G
 ```
 
 Las imágenes deben formar parte del repositorio para que aparezcan en GitHub. Usa texto alternativo descriptivo y evita rutas locales de tu computadora.
-
-## Manual
-
-Consulta el [manual de usuario](auxiliares/MANUAL_USUARIO.md) para ver instrucciones detalladas y sugerencias de uso.
