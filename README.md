@@ -3,7 +3,7 @@
 Herramienta de escritorio para explorar imágenes del Sol, superponer una cuadrícula heliográfica y realizar mediciones visuales sobre el disco solar y sus prominencias.
 
 <p align="center">
-  <img src="logo.png" alt="Ejemplo de imagen solar anotada con cuadrícula y mediciones" width="360">
+  <img src="img/main_window.jpg" alt="Ejemplo de imagen solar anotada con cuadrícula y mediciones" width="360">
 </p>
 
 ## Funciones
