@@ -19,7 +19,7 @@ Herramienta de escritorio para explorar imágenes del Sol, superponer una cuadr�
 - Añade referencias visuales de la Tierra y Júpiter.
 - Permite activar un coronógrafo, girar la imagen y la cuadrícula por separado, y cambiar la fecha solar usada para los parámetros de referencia.
 - Exporta una imagen PNG anotada a la resolución original, con las mediciones, la cuadrícula y las referencias visibles.
-- Descarga imágenes solares SUVI por banda y genera videos MP4 con FFmpeg; cada banda conserva sus imágenes y su video en una carpeta independiente.
+- Descarga imágenes solares SUVI (Solar Ultraviolet Imager) por banda y genera videos MP4 con FFmpeg; cada banda conserva sus imágenes y su video en una carpeta independiente.
 - Puede generar el video directamente a partir de imágenes descargadas previamente, muestra el avance y abre la carpeta de salida al terminar.
 - Guarda y recupera la configuración, incluida la ruta predeterminada de salida de películas, y ofrece interfaz en español e inglés.
 
@@ -40,13 +40,17 @@ Los iconos son accesos directos a estas acciones; al dejar el puntero sobre uno 
 <p align="center">
   <img src="img/icons.jpg" alt="Barra de iconos">
 </p>
-| Grupo | Acciones |
-|---|---|
+| Acciones |
 | Archivo | Abrir imagen, exportar imagen anotada, guardar configuración y cargar configuración. |
+
 | Mediciones | Marcar el contorno solar, medir sobre la esfera, medir prominencia radial o lineal, medir filamentos y medir áreas solares. |
+
 | Vista | Mostrar u ocultar la cuadrícula heliográfica y activar o desactivar el coronógrafo. |
+
 | Referencias | Colocar la Tierra o Júpiter, descargar regiones activas de NOAA/SWPC y activar el movimiento de sus etiquetas. |
+
 | Parámetros | Ajustar parámetros solares, elegir la fecha y abrir los controles de rotación. |
+
 | Animación | Abrir el lienzo para seleccionar una banda SUVI, elegir la carpeta de salida, descargar imágenes y crear el video MP4. |
 
 La rueda del ratón acerca o aleja la vista alrededor del cursor. Mantén pulsado el botón derecho y arrastra para desplazarla. Los controles de rotación también están disponibles con **Alt+M**.
@@ -55,7 +59,7 @@ La rueda del ratón acerca o aleja la vista alrededor del cursor. Mantén pulsad
 <p align="center">
   <img src="img/animacion_solar.jpg" alt="animacion solar">
 </p>
-La ventana **Animación solar por banda** proporciona un lienzo independiente para descargar secuencias de imágenes solares SUVI y convertirlas en video. Las bandas disponibles son **Fe093, Fe131, Fe171, Fe195, Fe284 y He303**. La descarga consulta el servicio de imágenes SUVI de SSEC/Wisconsin para GOES-19 y requiere conexión a Internet.
+La ventana **Animación solar por banda** proporciona un lienzo independiente para descargar secuencias de imágenes solares SUVI(Solar Ultraviolet Imager) y convertirlas en video. Las bandas disponibles son **Fe093, Fe131, Fe171, Fe195, Fe284 y He303**. La descarga consulta el servicio de imágenes SUVI de SSEC/Wisconsin para GOES-19 y requiere conexión a Internet.
 
 ### Elegir la carpeta de salida
 
