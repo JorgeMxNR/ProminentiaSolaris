@@ -52,7 +52,9 @@ Los iconos son accesos directos a estas acciones; al dejar el puntero sobre uno 
 La rueda del ratón acerca o aleja la vista alrededor del cursor. Mantén pulsado el botón derecho y arrastra para desplazarla. Los controles de rotación también están disponibles con **Alt+M**.
 
 ## Animaciones solares por banda
-
+<p align="center">
+  <img src="img/animacion_solar.jpg" alt="animacion solar">
+</p>
 La ventana **Animación solar por banda** proporciona un lienzo independiente para descargar secuencias de imágenes solares SUVI y convertirlas en video. Las bandas disponibles son **Fe093, Fe131, Fe171, Fe195, Fe284 y He303**. La descarga consulta el servicio de imágenes SUVI de SSEC/Wisconsin para GOES-19 y requiere conexión a Internet.
 
 ### Elegir la carpeta de salida
