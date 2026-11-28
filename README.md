@@ -34,7 +34,9 @@ La fecha inicial puede estimarse a partir de la fecha del archivo de imagen. Si 
 ## Iconos de la barra
 
 Los iconos son accesos directos a estas acciones; al dejar el puntero sobre uno aparece su nombre. Las opciones también están disponibles en los menús.
-
+<p align="center">
+  <img src="img/icons.jpg" alt="Barra de iconos">
+</p>
 | Grupo | Acciones |
 |---|---|
 | Archivo | Abrir imagen, exportar imagen anotada, guardar configuración y cargar configuración. |
