@@ -40,8 +40,7 @@ Los iconos son accesos directos a estas acciones; al dejar el puntero sobre uno 
 <p align="center">
   <img src="img/icons.jpg" alt="Barra de iconos">
 </p>
-| Acciones |
-| Archivo | Abrir imagen, exportar imagen anotada, guardar configuración y cargar configuración. |
+| Acciones | Archivo | Abrir imagen, exportar imagen anotada, guardar configuración y cargar configuración. |
 
 | Mediciones | Marcar el contorno solar, medir sobre la esfera, medir prominencia radial o lineal, medir filamentos y medir áreas solares. |
 
@@ -80,7 +79,7 @@ La aplicación crea una estructura separada por banda:
 <Carpeta base>/Fe171/img/Fe171_frame_00004.jpg
 <Carpeta base>/Fe171/img/Fe171_frame_00005.jpg
 ...
-
+```
 
 Las imágenes que ya existen y tienen contenido se reutilizan en lugar de volver a descargarse. Al terminar, el estado informa cuántas imágenes se descargaron, cuántas se reutilizaron y cuántas fallaron; durante el proceso se muestra el avance de los fotogramas.
 
