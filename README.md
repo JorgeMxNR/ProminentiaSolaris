@@ -62,19 +62,3 @@ Cada par de puntos de una medición interior crea una nueva medida. Las medicion
 Desde **Referencias**, coloca la Tierra o Júpiter haciendo clic en la posición deseada de la imagen. Puedes mostrar sus etiquetas o quitar las referencias sin borrar las mediciones.
 
 La opción de regiones activas consulta el Solar Region Summary de NOAA/SWPC. Se necesita conexión a Internet para descargar los datos. Las etiquetas se pueden arrastrar para separarlas de las regiones; su posición sobre el disco depende de la fecha y de los parámetros solares configurados.
-
-## Imágenes en GitHub
-
-El ejemplo de arriba se carga desde `logo.png`, que está en la raíz del repositorio. Para añadir capturas propias, crea una carpeta como `docs/images/`, incorpora allí los archivos de imagen y enlázalos desde este README con una ruta relativa:
-
-```markdown
-![Ventana principal de Prominentia Solaris](docs/images/ventana-principal.png)
-```
-
-Para mostrar una imagen con un ancho limitado, como el ejemplo de este README, GitHub también permite HTML:
-
-```html
-<img src="docs/images/ventana-principal.png" alt="Ventana principal" width="700">
-```
-
-Las imágenes deben formar parte del repositorio para que aparezcan en GitHub. Usa texto alternativo descriptivo y evita rutas locales de tu computadora.
